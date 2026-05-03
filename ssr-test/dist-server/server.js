@@ -21,6 +21,6 @@ app.get("/{*path}", (req, res)=>{
 });
 // サーバ起動
 app.listen(port, ()=>{
-    console.log(`サーバが http:localhost:${port} で起動しました!`);
+    console.log(`サーバが http:localhost:${port} で起動しましたz`);
 });
 
