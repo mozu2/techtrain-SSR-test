@@ -19,10 +19,11 @@ app.get("/{*path}", (req, res) => {
     <!DOCTYPE html>
     <html>
     <head>
-    <link rel="stylesheet" href="/assets/index-DykytF2W.css">
+    <link rel="stylesheet" href="/assets/main-DykytF2W.css">
     </head>
     <body>
     <div id="root">${html}</div>
+    <script type="module" src="/assets/client-CqWPSgBm.js"></script>
     </body>
     </html>
     `)

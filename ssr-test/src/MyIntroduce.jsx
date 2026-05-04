@@ -4,9 +4,7 @@ const MyIntroduce =  () => {
 
     const [count, setCount] = useState(0)
 
-    const setCount = () =>{
-        count + 1
-    }
+    
 
     return(
         <>
