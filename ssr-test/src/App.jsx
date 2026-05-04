@@ -1,17 +1,25 @@
 
-import heroImg from './assets/hero.png'
-import './App.css'
-import {BrowserRouter, Routes, Route} from 'react-router-dom'
-import MyIntroduce from './MyIntroduce'
 
-function App() {
+import { Routes, Route} from 'react-router-dom'
+import MyIntroduce from './MyIntroduce'
+import Notfound from './NotFound'
+import Home from './Home'
+import Detail from './Detail'
+import Nav from './Nav'
+
+function App({ serverData }) {
 
   return (
-    <BrowserRouter>
+    <>
+      <Nav/>
     <Routes>
-      <Route path='/' element={<MyIntroduce/>}/>
+      <Route path='/' element={<MyIntroduce serverData={serverData}/>}/>
+      <Route path='/detail' element={<Detail/>}/>
+      <Route path='/home' element={<Home/>}/>
+      <Route path='*' element={<Notfound/>}/>
     </Routes>
-    </BrowserRouter>
+    </>
+    
  )
 }
 

@@ -1,7 +1,11 @@
+import { BrowserRouter } from "react-router-dom";
 import { hydrateRoot } from "react-dom/client";
-import MyIntroduce from "./MyIntroduce";
+import App from "./App";
 
+    const serverData = document.getElementById('server-data').textContent
 hydrateRoot(
     document.getElementById('root'),
-    <MyIntroduce />
+    <BrowserRouter>
+    <App serverData={serverData}/>
+    </BrowserRouter>
 )

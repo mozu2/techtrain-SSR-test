@@ -1,6 +1,6 @@
 import { jsx as _jsx, jsxs as _jsxs, Fragment as _Fragment } from "react/jsx-runtime";
 import { useState } from "react";
-const MyIntroduce = ()=>{
+const MyIntroduce = ({ serverData })=>{
     const [count, setCount] = useState(0);
     return /*#__PURE__*/ _jsxs(_Fragment, {
         children: [
@@ -11,7 +11,7 @@ const MyIntroduce = ()=>{
                 children: "田中太郎"
             }),
             /*#__PURE__*/ _jsx("p", {
-                children: "田中太郎"
+                children: serverData
             }),
             /*#__PURE__*/ _jsxs("button", {
                 onClick: ()=>setCount(count + 1),

@@ -10,7 +10,7 @@
     "preview": "vite preview",
     "build:server": "swc server.js -o dist-server/server.js",
     "dev:server": "nodemon server.js",
-    "start:server":"node --require @swc-node/register server.js"
+    "start:server": "node --require @swc-node/register server.js"
   },
   "dependencies": {
     "@reduxjs/toolkit": "^2.11.2",
